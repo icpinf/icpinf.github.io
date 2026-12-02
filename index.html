@@ -221,6 +221,8 @@ body {
 .film .pager .dir { font-size: 11px; color: var(--muted); display: block; margin-bottom: 4px; }
 .film .pager .name { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 18px; }
 .film .pager .next { text-align: right; margin-left: auto; }
+.film .refs-list { list-style: none; margin: 40px 0 0; padding: 0; }
+.film .refs-list li { margin: 0 0 22px; padding-left: 2em; text-indent: -2em; }
 .film .reading { margin-top: 72px; border-top: 1px solid var(--line); padding-top: 8px; }
 .film .reading .rt { font-size: 32px; margin-top: 40px; }
 .film .reading h3 {
@@ -253,6 +255,7 @@ body {
       <a href="#work">Four texts</a>
       <a href="#about">Method</a>
       <a href="#contact">Cultural Imaginary</a>
+      <a href="#references">References</a>
     </nav>
   </div>
 </header>
@@ -648,9 +651,30 @@ body {
   </nav>
 </main>
 </div>
+<div id="references" class="view film" hidden>
+<header><div class="wrap"><a class="back mono" href="#work">← Four texts, one trajectory</a></div></header>
+<main class="wrap">
+  <h1>References</h1>
+  <ul class="refs-list">
+    <li>Bee Movie. 2007. Directed by Simon J. Smith and Steve Hickner. DreamWorks Animation.</li>
+    <li>Belmore, Melanie, and Melanie Braith. 2018. "Channelling Indigenous Knowledge through Digital Transmission: The Opportunities and Limitations of Indigenous Computer Games." In Looking Back and Living Forward, edited by Jennifer Markides and Laura Forsythe, 115-22. BRILL.</li>
+    <li>Blair, Ann. 2010. "The Impact of Early Printed Reference Books." In Too Much to Know: Managing Scholarly Information Before the Modern Age, 230-64. Yale University Press.</li>
+    <li>Blair, Ann. 2010. "From Too Much to Know: Managing Scholarly Information Before the Modern Age." In Information: A Reader, edited by Eric Hayot, Lea Pao, and Anatoly Detwyler, 341-51. Columbia University Press, 2021.</li>
+    <li>Finn, Ed. 2017. "Building the Star Trek Computer." In What Algorithms Want: Imagination in the Age of Computing, 57-85. MIT Press.</li>
+    <li>Foucault, Michel. 1966. "From The Order of Things: An Archaeology of the Human Sciences." In Information: A Reader, edited by Eric Hayot, Lea Pao, and Anatoly Detwyler, 93-104. Columbia University Press, 2021.</li>
+    <li>Hayles, N. Katherine. 1999. How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics. University of Chicago Press.</li>
+    <li>Her. 2013. Directed by Spike Jonze. Warner Bros.</li>
+    <li>McGregor, Deborah. 2021. "Indigenous Knowledge Systems in Environmental Governance in Canada." KULA: Knowledge Creation, Dissemination, and Preservation Studies 5 (1).</li>
+    <li>Peters, John Durham. 1988. "Information: Notes Toward a Critical History." Journal of Communication Inquiry.</li>
+    <li>Poovey, Mary. 1998. "From A History of the Modern Fact: Problems of Knowledge in the Sciences of Wealth and Society." In Information: A Reader, edited by Eric Hayot, Lea Pao, and Anatoly Detwyler, 105-12. Columbia University Press, 2021.</li>
+    <li>Project Hail Mary. 2026. Directed by Phil Lord and Christopher Miller.</li>
+    <li>Sim, Gerald. 2024. "Moneyball: Data Platonism and Data Complaisance." In Screening Big Data, 101-38. Routledge.</li>
+  </ul>
+</main>
+</div>
 <script>
 (function () {
-  var titles = {"bee-movie":"Bee Movie (2007)","snowden":"Snowden (2016)","her":"Her (2013)","project-hail-mary":"Project Hail Mary (2026)"};
+  var titles = {"bee-movie":"Bee Movie (2007)","snowden":"Snowden (2016)","her":"Her (2013)","project-hail-mary":"Project Hail Mary (2026)","references":"References"};
   var home = 'Four texts, one trajectory';
   function show() {
     var id = decodeURIComponent(location.hash.slice(1));
